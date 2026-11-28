@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Taiao Huru Huri</title>
+<meta name="description" content="Get in touch with Charles Barrie of Taiao Huru Huri - Whakapā mai.">
+<link rel="canonical" href="https://thh.co.nz/contact">
+<meta name="theme-color" content="#16382a">
+<meta name="geo.region" content="NZ">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Taiao Huru Huri">
+<meta property="og:title" content="Contact | Taiao Huru Huri">
+<meta property="og:description" content="Get in touch with Charles Barrie of Taiao Huru Huri - Whakapā mai.">
+<meta property="og:url" content="https://thh.co.nz/contact">
+<meta name="msapplication-TileColor" content="#00a300">
+<meta name="msapplication-TileImage" content="mstile-150x150.png">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><img src="images/logo-white.png" alt=""></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="sr-only">Menu</span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="resources.html">Resources</a></li><li><a href="blog/index.html">Blog</a></li><li><a href="galleries/index.html">Galleries</a></li><li><a href="case-studies/index.html">Case studies</a></li></ul></nav>
+  </div>
+</header>
+<main id="main-content">
+<header class="page-head"><div class="container"><h1>Contact Charles</h1></div></header>
+<div class="section"><div class="container">
+<div class="prose">
+<p><strong>Charles Barrie</strong></p>
+<p><strong>Kaihautū Taiao Huru Huri -  Chief Landscape Navigator</strong></p>
+</div>
+<!--
+  CONTACT FORM SETUP: static sites can't send email by themselves.
+  Replace the action URL below with your form-handling endpoint
+  (Formspree, Web3Forms, Getform, a Cloudflare Pages Function, etc.).
+  Field names (name, email, subject, message) work with all of them.
+  The hidden "_gotcha" field is a simple spam honeypot.
+-->
+<form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+  <div><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+  <div><label for="f-email">Your email address</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+  <div><label for="f-subject">Subject</label><input id="f-subject" name="subject" type="text" required></div>
+  <div><label for="f-message">Message</label><textarea id="f-message" name="message" required></textarea></div>
+  <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div><button class="btn" type="submit">Send message</button></div>
+</form>
+</div></div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <nav aria-label="Footer"><a href="contact.html">Contact</a></nav>
+    <p>&copy; Taiao Huru Huri &middot; Charles Barrie</p>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
